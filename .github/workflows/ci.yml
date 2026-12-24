@@ -122,7 +122,7 @@ jobs:
       - run: uv run python benchmarks/benchmark.py --markdown benchmark-results.md
       - name: Post results as a PR comment
         if: always()
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: benchmark-results
           path: benchmark-results.md
